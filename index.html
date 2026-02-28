@@ -671,6 +671,22 @@
 .MJXc-TeX-size4-R {font-family: MJXc-TeX-size4-R,MJXc-TeX-size4-Rw}
 .MJXc-TeX-vec-R {font-family: MJXc-TeX-vec-R,MJXc-TeX-vec-Rw}
 .MJXc-TeX-vec-B {font-family: MJXc-TeX-vec-B,MJXc-TeX-vec-Bx,MJXc-TeX-vec-Bw}
+
+.table-a audio {
+  width: 220px;
+  height: 30px;
+  display: block;
+  margin-left: 0;
+  margin-right: auto;
+}
+
+.table-b audio {
+  width: 150px;
+  height: 30px;
+  display: block;
+  margin-left: 0;
+  margin-right: auto;
+}
 @font-face {font-family: MJXc-TeX-ams-R; src: local('MathJax_AMS'), local('MathJax_AMS-Regular')}
 @font-face {font-family: MJXc-TeX-ams-Rw; src /*1*/: url('https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/fonts/HTML-CSS/TeX/eot/MathJax_AMS-Regular.eot'); src /*2*/: url('https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/fonts/HTML-CSS/TeX/woff/MathJax_AMS-Regular.woff') format('woff'), url('https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/fonts/HTML-CSS/TeX/otf/MathJax_AMS-Regular.otf') format('opentype')}
 @font-face {font-family: MJXc-TeX-cal-B; src: local('MathJax_Caligraphic Bold'), local('MathJax_Caligraphic-Bold')}
@@ -798,11 +814,270 @@
             <hr>
             <div class="row text-center">
                 <div class="col">
-                    <p class="h2 font-weight-bold ">Baseline Comparison Samples</p>
+                    <p class="h2 font-weight-bold ">Accent Conversion Comparison</p>
+                    <p>We used the same input samples for L2 speaker (L2-ARCTIC) from the demo page of <a href="https://accentconversion.github.io/">Streaming Baseline [28]  </a></p>
+                    <p> [28] Nguyen, Tuan-Nam, et al. "Streaming Non-Autoregressive Model for Accent Conversion and Pronunciation Improvement." Proc. Interspeech 2025. 2025.</a></p>
                 </div>
             </div>
 		</div>
 
+       <div class="columns is-centered has-text-centered"> 
+        <table class="table table-a" style="background-color: transparent;">
+          <thead>
+            <tr> 
+              <th align="center"><strong>Input<br>(Arabic Accent)</strong></th>
+              <th align="center" style="color: hsl(204, 92%, 37%);"><strong>AccentDrift<br>(Streaming, 0.5s)</strong></th>
+              <th align="center" style="color: hsl(204, 92%, 37%);"><strong>AccentDrift<br>(Streaming, 0.9s)</strong></th>
+              <th align="center"><strong>Streaming Baseline <br>(Streaming, 0.8s) </strong></th>
+              <th align="center"><strong>Vevo-Style<br>(Non-Streaming) </strong></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>   
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/input/arabic/arctic_a0087.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_520ms/arabic/arctic_a0087.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_920ms/arabic/arctic_a0087.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/interspeech2025_streaming_ac/arabic/arabic_arctic_a0087.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/vevo_style_demo/arabic/arctic_a0087.wav" type="audio/wav"></audio></td>
+            </tr>
+            <tr>   
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/input/arabic/arctic_b0044.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_520ms/arabic/arctic_b0044.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_920ms/arabic/arctic_b0044.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/interspeech2025_streaming_ac/arabic/arabic_arctic_b0044.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/vevo_style_demo/arabic/arctic_b0044.wav" type="audio/wav"></audio></td>
+            </tr>
+			<tr>   
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/input/arabic/arctic_b0280.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_520ms/arabic/arctic_b0280.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_920ms/arabic/arctic_b0280.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/interspeech2025_streaming_ac/arabic/arabic_arctic_b0280.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/vevo_style_demo/arabic/arctic_b0280.wav" type="audio/wav"></audio></td>
+            </tr>
+			<tr>   
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/input/arabic/arctic_b0534.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_520ms/arabic/arctic_b0534.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_920ms/arabic/arctic_b0534.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/interspeech2025_streaming_ac/arabic/arabic_arctic_b0534.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/vevo_style_demo/arabic/arctic_b0534.wav" type="audio/wav"></audio></td>
+            </tr>
+	  </tbody>
+		<thead>
+            <tr> 
+              <th align="center"><strong>Input<br>(Chinese Accent)</strong></th>
+              <th align="center" style="color: hsl(204, 92%, 37%);"><strong>AccentDrift<br>(Streaming, 0.5s)</strong></th>
+              <th align="center" style="color: hsl(204, 92%, 37%);"><strong>AccentDrift<br>(Streaming, 0.9s)</strong></th>
+              <th align="center"><strong>Streaming Baseline <br>(Streaming, 0.8s) </strong></th>
+              <th align="center"><strong>Vevo-Style<br>(Non-Streaming) </strong></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>   
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/input/chinese/a0011.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_520ms/chinese/a0011.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_920ms/chinese/a0011.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/interspeech2025_streaming_ac/chinese/chinese_a0011.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/vevo_style_demo/chinese/a0011.wav" type="audio/wav"></audio></td>
+            </tr>
+            <tr>   
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/input/chinese/a0021.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_520ms/chinese/a0021.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_920ms/chinese/a0021.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/interspeech2025_streaming_ac/chinese/chinese_a0021.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/vevo_style_demo/chinese/a0021.wav" type="audio/wav"></audio></td>
+            </tr>
+			<tr>   
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/input/chinese/a0027.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_520ms/chinese/a0027.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_920ms/chinese/a0027.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/interspeech2025_streaming_ac/chinese/chinese_a0027.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/vevo_style_demo/chinese/a0027.wav" type="audio/wav"></audio></td>
+            </tr>
+			<tr>   
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/input/chinese/a0032.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_520ms/chinese/a0032.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_920ms/chinese/a0032.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/interspeech2025_streaming_ac/chinese/chinese_a0032.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/vevo_style_demo/chinese/a0032.wav" type="audio/wav"></audio></td>
+            </tr>
+		</tbody>
+		<thead>
+            <tr> 
+              <th align="center"><strong>Input<br>(Vietnamese Accent)</strong></th>
+              <th align="center" style="color: hsl(204, 92%, 37%);"><strong>AccentDrift<br>(Streaming, 0.5s)</strong></th>
+              <th align="center" style="color: hsl(204, 92%, 37%);"><strong>AccentDrift<br>(Streaming, 0.9s)</strong></th>
+              <th align="center"><strong>Streaming Baseline <br>(Streaming, 0.8s) </strong></th>
+              <th align="center"><strong>Vevo-Style<br>(Non-Streaming) </strong></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>   
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/input/vietnamese/arctic_a0023.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_520ms/vietnamese/arctic_a0023.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_920ms/vietnamese/arctic_a0023.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/interspeech2025_streaming_ac/vietnamese/vietnamese_arctic_a0023.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/vevo_style_demo/vietnamese/arctic_a0023.wav" type="audio/wav"></audio></td>
+            </tr>
+            <tr>   
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/input/vietnamese/arctic_a0073.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_520ms/vietnamese/arctic_a0073.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_920ms/vietnamese/arctic_a0073.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/interspeech2025_streaming_ac/vietnamese/vietnamese_arctic_a0073.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/vevo_style_demo/vietnamese/arctic_a0073.wav" type="audio/wav"></audio></td>
+            </tr>
+			<tr>   
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/input/vietnamese/arctic_b0358.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_520ms/vietnamese/arctic_b0358.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_920ms/vietnamese/arctic_b0358.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/interspeech2025_streaming_ac/vietnamese/vietnamese_arctic_b0358.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/vevo_style_demo/vietnamese/arctic_b0358.wav" type="audio/wav"></audio></td>
+            </tr>
+			<tr>   
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/input/vietnamese/arctic_b0450.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_520ms/vietnamese/arctic_b0450.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_920ms/vietnamese/arctic_b0450.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/interspeech2025_streaming_ac/vietnamese/vietnamese_arctic_b0450.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/vevo_style_demo/vietnamese/arctic_b0450.wav" type="audio/wav"></audio></td>
+            </tr>
+		</tbody>
+		<thead>
+            <tr> 
+              <th align="center"><strong>Input<br>(Indian Accent)</strong></th>
+              <th align="center" style="color: hsl(204, 92%, 37%);"><strong>AccentDrift<br>(Streaming, 0.5s)</strong></th>
+              <th align="center" style="color: hsl(204, 92%, 37%);"><strong>AccentDrift<br>(Streaming, 0.9s)</strong></th>
+              <th align="center"><strong>Streaming Baseline <br>(Streaming, 0.8s) </strong></th>
+              <th align="center"><strong>Vevo-Style<br>(Non-Streaming) </strong></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>   
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/input/indian/arctic_a0007.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_520ms/indian/arctic_a0007.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_920ms/indian/arctic_a0007.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/interspeech2025_streaming_ac/indian/indian_arctic_a0007.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/vevo_style_demo/indian/arctic_a0007.wav" type="audio/wav"></audio></td>
+            </tr>
+            <tr>   
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/input/indian/arctic_a0012.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_520ms/indian/arctic_a0012.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_920ms/indian/arctic_a0012.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/interspeech2025_streaming_ac/indian/indian_arctic_a0012.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/vevo_style_demo/indian/arctic_a0012.wav" type="audio/wav"></audio></td>
+            </tr>
+			<tr>   
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/input/indian/arctic_a0581.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_520ms/indian/arctic_a0581.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_920ms/indian/arctic_a0581.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/interspeech2025_streaming_ac/indian/indian_arctic_a0581.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/vevo_style_demo/indian/arctic_a0581.wav" type="audio/wav"></audio></td>
+            </tr>
+			<tr>   
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/input/indian/arctic_b0065.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_520ms/indian/arctic_b0065.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_920ms/indian/arctic_b0065.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/interspeech2025_streaming_ac/indian/indian_arctic_b0065.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/vevo_style_demo/indian/arctic_b0065.wav" type="audio/wav"></audio></td>
+            </tr>
+		</tbody>
+		<thead>
+            <tr> 
+              <th align="center"><strong>Input<br>(Korean Accent)</strong></th>
+              <th align="center" style="color: hsl(204, 92%, 37%);"><strong>AccentDrift<br>(Streaming, 0.5s)</strong></th>
+              <th align="center" style="color: hsl(204, 92%, 37%);"><strong>AccentDrift<br>(Streaming, 0.9s)</strong></th>
+              <th align="center"><strong>Streaming Baseline <br>(Streaming, 0.8s) </strong></th>
+              <th align="center"><strong>Vevo-Style<br>(Non-Streaming) </strong></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>   
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/input/korean/arctic_a0087.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_520ms/korean/arctic_a0087.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_920ms/korean/arctic_a0087.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/interspeech2025_streaming_ac/korean/korean_arctic_a0087.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/vevo_style_demo/korean/arctic_a0087.wav" type="audio/wav"></audio></td>
+            </tr>
+            <tr>   
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/input/korean/arctic_b0044.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_520ms/korean/arctic_b0044.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_920ms/korean/arctic_b0044.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/interspeech2025_streaming_ac/korean/korean_arctic_b0044.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/vevo_style_demo/korean/arctic_b0044.wav" type="audio/wav"></audio></td>
+            </tr>
+			<tr>   
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/input/korean/arctic_b0280.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_520ms/korean/arctic_b0280.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_920ms/korean/arctic_b0280.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/interspeech2025_streaming_ac/korean/korean_arctic_b0280.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/vevo_style_demo/korean/arctic_b0280.wav" type="audio/wav"></audio></td>
+            </tr>
+			<tr>   
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/input/korean/arctic_b0534.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_520ms/korean/arctic_b0534.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/accentdrift_920ms/korean/arctic_b0534.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/interspeech2025_streaming_ac/korean/korean_arctic_b0534.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/vevo_style_demo/korean/arctic_b0534.wav" type="audio/wav"></audio></td>
+            </tr>
+
+	  </tbody>
+	</table>
+	       <!-- Audio Samples -->
+        <div class="col">
+            <hr>
+            <div class="row text-left">
+                <div class="col">
+                    <p class="h2 font-weight-bold ">Sparse Semantic Tokenization and Hierarchical Style Adaptation</p>
+                    <p>We compare a dense semantic tokenizer (CosyVoice 3) with our sparse semantic tokenizer to demonstrate the necessity of a sparse information bottleneck for accent conversion. 
+						Furthermore, the hierarchical style adaptation framework enables the preservation of the source speech timbre.
+					</p>
+
+
+                </div>
+            </div>
+		</div>
+
+       <div class="columns is-centered has-text-centered"> 
+        <table class="table table-b" style="background-color: transparent;">
+          <thead>
+            <tr> 
+              <th align="center"><strong>Source<br>(Indian Accent)</strong></th>
+              <th align="center"><strong>Target<br>(US Accent)</strong></th>
+              <th align="center" style="color: hsl(204, 92%, 37%);"><strong>AccentDrift<br>(AC)</strong></th>
+              <th align="center"><strong>Vevo-Style<br>(AC) </strong></th>
+              <th align="center"><strong>Vevo-Voice<br>(AC + VC) </strong></th>
+              <th align="center"><strong>CosyVoice3<br>(VC) </strong></th>
+              <th align="center"><strong>CosyVoice3<br>(Recon.) </strong></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>   
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/ablation_indian/gt/p248_005_mic1.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/ablation_indian/gt/p306_006_mic1.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/ablation_indian/accentdrift_520ms/p248_005_mic1.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/ablation_indian/vevo_style/p248_005_mic1.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/ablation_indian/vevo_voice/p248_005_mic1.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/ablation_indian/cosy3_vc/p248_005_mic1.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/ablation_indian/cosy3_recon//p248_005_mic1.wav" type="audio/wav"></audio></td>
+            </tr>
+			<tr>   
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/ablation_indian/gt/p248_171_mic1.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/ablation_indian/gt//p306_006_mic1.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/ablation_indian/accentdrift_520ms/p248_171_mic1.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/ablation_indian/vevo_style/p248_171_mic1.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/ablation_indian/vevo_voice/p248_171_mic1.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/ablation_indian/cosy3_vc/p248_171_mic1.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/ablation_indian/cosy3_recon/p248_171_mic1.wav" type="audio/wav"></audio></td>
+            </tr>
+			<tr>   
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/ablation_indian/gt/p248_371_mic1.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/ablation_indian/gt/p306_006_mic1.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/ablation_indian/accentdrift_520ms/p248_371_mic1.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/ablation_indian/vevo_style/p248_371_mic1.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/ablation_indian/vevo_voice/p248_371_mic1.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/ablation_indian/cosy3_vc/p248_371_mic1.wav" type="audio/wav"></audio></td>
+                <td width="10%" style="text-align: center;"><audio controls controlslist="nodownload"><source src="demo/ablation_indian/cosy3_recon/p248_371_mic1.wav" type="audio/wav"></audio></td>
+            </tr>
+	  </tbody>
+	</table>
                 <!-- Optional JavaScript -->
                 <!-- jQuery first, then Popper.js, then Bootstrap JS -->
                 <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
